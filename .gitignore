@@ -175,3 +175,8 @@ outputs/
 exported-notebooks/
 exported-outputs/
 **/embeddings/*
+
+# Obsidian wiki volatile state
+wiki/.obsidian/workspace.json
+wiki/.obsidian/workspace-mobile.json
+wiki/.obsidian/cache
