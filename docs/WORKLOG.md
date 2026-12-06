@@ -12,6 +12,10 @@
 - 푸시 권한 없는 origin 대신 포크 사용: `fork` 리모트 = https://github.com/yuncyyuncy-alt/agu26-prithvi-fms-workshop, 커밋 `11084ae` 푸시
 - 표준 형식 적용: `wiki/` Obsidian 볼트(허브 + 노트 4개), `docs/WORKLOG.md`, 프로젝트 `CLAUDE.md`, `.gitignore`에 위키 휘발 상태 제외 추가
 
+### 저자 확인 거리
+- JupyterLab 접속(localhost:8888) 및 01 노트북 출력이 의도대로 커밋됐는지 확인
+- 03_scratch_baseline.ipynb 두 런(LR 1e-5 / 1e-4) 설계가 비교 목적에 맞는지 검토
+
 ### 다음 세션
 - `02_prithvi_eo_embeddings.ipynb` 실행
 - 03 스크래치 베이스라인 결과를 참조 full fine-tune과 비교
